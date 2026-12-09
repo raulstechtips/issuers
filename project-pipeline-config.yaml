@@ -3,6 +3,10 @@ project-config:
   project-description: "Helm chart that installs certificate issuers"
   project-namespace: cert-manager
   publish-targets: [ghcr]
+  argo-deploy-targets:
+    - issuers
+  argo-release-targets:
+    - issuers
   pipeline-steps:
     helm-test: true
     trivy-scan: true
